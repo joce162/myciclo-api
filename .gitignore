@@ -1,0 +1,6 @@
+.gradle/
+build/
+.idea/
+out/
+*.iml
+gradle/gradle-daemon-jvm.properties
