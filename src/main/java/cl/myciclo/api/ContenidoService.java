@@ -13,7 +13,7 @@ public class ContenidoService {
 
     private final List<Guia> guias = List.of(
         new Guia(1,
-            "¿Qué es EVA? (desde el servidor)\"",
+            "¿Qué es EVA?",
             "Test de ovulación en saliva, reutilizable, con microscopio 50x.",
             "EVA es un test de ovulación en saliva reutilizable. Integra un microscopio de aumento 50x "
                 + "para observar los patrones que se forman al secarse una muestra de saliva. Su propósito "
